@@ -108,5 +108,3 @@ A static preview image is included for reference.
 ## Author
 
 **Pranjal Lalit Chavle**  
-MSc Data Science
-250062333
