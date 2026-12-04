@@ -107,4 +107,6 @@ A static preview image is included for reference.
 
 ## Author
 
-**Pranjal Lalit Chavle**  
+**Pranjal Lalit Chavle** 
+**MSc - Data Science**
+Aston University
